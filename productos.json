@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "nombre": "Lámpara Colgante",
+    "categoria": "Iluminación",
+    "imagen": "img/productos/lampara.webp",
+    "descripcion": "Luz cálida para comedor."
+  },
+  {
+    "id": 2,
+    "nombre": "Guirnalda LED",
+    "categoria": "Decoración",
+    "imagen": "img/productos/guirnalda.webp",
+    "descripcion": "10 metros, exterior."
+  },
+  {
+    "id": 3,
+    "nombre": "Set Globos Metalizados",
+    "categoria": "Cotillón",
+    "imagen": "img/productos/globos.webp",
+    "descripcion": "Pack de 12 unidades."
+  }
+]

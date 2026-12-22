@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Megalux | Iluminación, Decoración y Cotillón</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link 
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Barra superior de avisos -->
+    <!-- Barra superior de avisos (marquee infinito) -->
+  <div class="top-bar" aria-label="Promociones vigentes">
+    <div class="top-bar__track">
+      <!-- Primer bloque -->
+      <div class="top-bar__group">
+        <span>DESPACHOS EN EL DÍA</span>
+        <span class="top-bar__sep" aria-hidden="true">|</span>
+        <span>ENVÍOS A TODO EL PAÍS</span>
+        <span class="top-bar__sep" aria-hidden="true">|</span>
+        <span>10% OFF EN COMPRAS MAYOR DE $15000 EN <strong class="promo-highlight">EFECTIVO</strong> Y <strong class="promo-highlight"> TRANSFERENCIA</strong></span>
+        <span class="top-bar__sep" aria-hidden="true">|</span>
+        <span>ENVÍO GRATIS A DOMICILIO EN COMPRAS DESDE $...</span>
+        <span class="top-bar__sep" aria-hidden="true">|</span>
+      </div>
+
+      <!-- Copia exacta para que el bucle no tenga huecos -->
+      <div class="top-bar__group" aria-hidden="true">
+        <span>DESPACHOS EN EL DÍA</span>
+        <span class="top-bar__sep">|</span>
+        <span>ENVÍOS A TODO EL PAÍS</span>
+        <span class="top-bar__sep">|</span>
+        <span>10% OFF EN COMPRAS MAYOR DE $15000 EN <strong class="promo-highlight">EFECTIVO</strong> Y <strong class="promo-highlight"> TRANSFERENCIA</strong></span>
+        <span class="top-bar__sep">|</span>
+        <span>ENVÍO GRATIS A DOMICILIO EN COMPRAS DESDE $...</span>
+        <span class="top-bar__sep">|</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Encabezado principal -->
+  <header class="site-header">
+    <a href="#inicio" class="logo">MEGALUX</a>
+
+    <form class="search-box" role="search">
+      <input type="search" placeholder="¿Qué estas buscando?" aria-label="Buscar productos">
+      <button type="submit" aria-label="Buscar"><button type="submit" aria-label="Buscar">
+  <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/>
+    <path d="M20 20l-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+  </svg>
+</button>🔍</button>
+    </form>
+
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#categorias">Categorías</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+    <!-- Contenido principal de la página -->
+  <main id="inicio">
+
+    <!-- Sección del carrusel principal (Hero) -->
+    <section class="hero-carousel" aria-label="Promociones destacadas">
+      <div class="carousel-track">
+        <div class="carousel-slide">Imagen 1</div>
+        <div class="carousel-slide is-active">Imagen 2 (Principal)</div>
+        <div class="carousel-slide">Imagen 3</div>
+      </div>
+
+      <button class="carousel-btn prev" type="button" aria-label="Imagen anterior">‹</button>
+      <button class="carousel-btn next" type="button" aria-label="Siguiente imagen">›</button>
+    </section>
+
+    <!-- Fila de 3 tarjetas NOVEDAD -->
+    <section class="novedades" aria-label="Novedades">
+      <article class="novedad-card is-highlighted">
+        <span class="novedad-icon" aria-hidden="true">🚚</span>
+        <h3>NOVEDAD</h3>
+      </article>
+
+      <article class="novedad-card">
+        <span class="novedad-icon" aria-hidden="true">🚚</span>
+        <h3>NOVEDAD</h3>
+      </article>
+
+      <article class="novedad-card">
+        <span class="novedad-icon" aria-hidden="true">🚚</span>
+        <h3>NOVEDAD</h3>
+      </article>
+    </section>
+
+        <!-- Sección NOSOTROS + bloque visual con flechas -->
+    <section id="nosotros" class="about-section" aria-labelledby="titulo-nosotros">
+      <h2 id="titulo-nosotros" class="section-title">NOSOTROS</h2>
+
+      <div class="about-showcase">
+        <div class="about-track">
+          <div class="about-slide is-active">Banner Nosotros 1</div>
+          <div class="about-slide">Banner Nosotros 2</div>
+          <div class="about-slide">Banner Nosotros 3</div>
+        </div>
+
+        <button class="showcase-btn prev" type="button" aria-label="Slide anterior de Nosotros">‹</button>
+        <button class="showcase-btn next" type="button" aria-label="Siguiente slide de Nosotros">›</button>
+      </div>
+    </section>
+
+        <!-- Sección PRODUCTOS MÁS DESTACADOS -->
+    <section class="featured-products" aria-labelledby="titulo-destacados">
+      <h2 id="titulo-destacados" class="section-title">PRODUCTOS MÁS DESTACADOS</h2>
+
+      <div class="products-grid">
+        <article class="product-card" data-product="Lámpara Colgante Nórdica">
+          <div class="product-thumb" aria-hidden="true"></div>
+          <h3 class="product-title">NOMBRE DEL PRODUCTO</h3>
+          <button class="btn-consult" type="button">CONSULTAR</button>
+        </article>
+
+        <article class="product-card" data-product="Tira LED Cálida 5m">
+          <div class="product-thumb" aria-hidden="true"></div>
+          <h3 class="product-title">NOMBRE DEL PRODUCTO</h3>
+          <button class="btn-consult" type="button">CONSULTAR</button>
+        </article>
+
+        <article class="product-card" data-product="Espejo Decorativo Redondo">
+          <div class="product-thumb" aria-hidden="true"></div>
+          <h3 class="product-title">NOMBRE DEL PRODUCTO</h3>
+          <button class="btn-consult" type="button">CONSULTAR</button>
+        </article>
+
+        <article class="product-card" data-product="Combo Cotillón Neón">
+          <div class="product-thumb" aria-hidden="true"></div>
+          <h3 class="product-title">NOMBRE DEL PRODUCTO</h3>
+          <button class="btn-consult" type="button">CONSULTAR</button>
+        </article>
+      </div>
+    </section>
+
+        <!-- Sección LO QUE DICEN NUESTROS CLIENTES -->
+    <section class="reviews-section" aria-labelledby="titulo-clientes">
+      <div class="reviews-header">
+        <h2 id="titulo-clientes" class="reviews-title">
+          LO QUE DICEN<br>
+          NUESTROS <span class="accent-yellow">CLIENTES</span>
+        </h2>
+
+        <div class="rating-badges">
+          <article class="rating-badge is-highlighted">
+            <span class="badge-icon badge-fb" aria-hidden="true">f</span>
+            <div class="badge-info">
+              <strong>5.0 <span class="stars">★★★★★</span></strong>
+              <small>Calificación excelente · +11 reseñas en Facebook</small>
+            </div>
+          </article>
+
+          <a
+            class="rating-badge"
+            href="https://www.google.com/maps/search/?api=1&query=Megalux+Av.+Colon+2045+Olavarria"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="badge-icon badge-google" aria-hidden="true">G</span>
+            <div class="badge-info">
+              <strong>5.0 <span class="stars">★★★★★</span></strong>
+              <small>Ver reseñas en Google · Av. Colón 2045</small>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Contenedor que también puede llenarse desde JS -->
+      <div class="reviews-grid" id="reviewsGrid">
+        <article class="review-card is-highlighted">
+          <span class="quote-mark" aria-hidden="true">”</span>
+          <div class="avatar">A</div>
+          <h3 class="reviewer-name">Nombre Apellido</h3>
+          <p class="reviewer-source">Google</p>
+          <p class="review-text">“Excelente atención de su personal, muchísimas gracias.”</p>
+        </article>
+
+        <article class="review-card">
+          <span class="quote-mark" aria-hidden="true">”</span>
+          <div class="avatar">A</div>
+          <h3 class="reviewer-name">Nombre Apellido</h3>
+          <p class="reviewer-source">Google</p>
+          <p class="review-text">“Excelente atención de su personal, muchísimas gracias.”</p>
+        </article>
+
+        <article class="review-card">
+          <span class="quote-mark" aria-hidden="true">”</span>
+          <div class="avatar">A</div>
+          <h3 class="reviewer-name">Nombre Apellido</h3>
+          <p class="reviewer-source">Google</p>
+          <p class="review-text">“Excelente atención de su personal, muchísimas gracias.”</p>
+        </article>
+
+        <article class="review-card">
+          <span class="quote-mark" aria-hidden="true">”</span>
+          <div class="avatar">A</div>
+          <h3 class="reviewer-name">Nombre Apellido</h3>
+          <p class="reviewer-source">Google</p>
+          <p class="review-text">“Excelente atención de su personal, muchísimas gracias.”</p>
+        </article>
+      </div>
+    </section>
+
+        <!-- Sección CATEGORÍAS -->
+    <section id="categorias" class="categories-section" aria-labelledby="titulo-categorias">
+      <h2 id="titulo-categorias" class="section-title">CATEGORÍAS</h2>
+
+      <div class="categories-grid">
+        <a href="#iluminacion" class="category-card" data-category="Iluminación">
+          <span class="category-label">ILUMINACIÓN</span>
+        </a>
+
+        <a href="#decoracion" class="category-card" data-category="Decoración">
+          <span class="category-label">DECORACIÓN</span>
+        </a>
+
+        <a href="#cotillon" class="category-card" data-category="Cotillón">
+          <span class="category-label">COTILLÓN</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Bloque Instagram + galería de 4 cuadrados -->
+    <section class="social-section" aria-label="Instagram de Megalux">
+      <div class="social-bar">
+        <a
+          class="social-handle"
+          href="https://www.instagram.com/megalux.hogar.iluminacion.deco/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="ig-icon" aria-hidden="true">◎</span>
+          <span>MEGALUX.HOGAR.ILUMINACION.DECO</span>
+        </a>
+
+        <a
+          class="btn-follow"
+          href="https://www.instagram.com/megalux.hogar.iluminacion.deco/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Seguir
+        </a>
+      </div>
+
+      <div class="social-gallery">
+        <div class="social-tile" aria-hidden="true"></div>
+        <div class="social-tile" aria-hidden="true"></div>
+        <div class="social-tile" aria-hidden="true"></div>
+        <div class="social-tile" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- Fila de 3 tarjetas de beneficios -->
+    <section class="perks-section" aria-label="Beneficios de compra">
+      <article class="perk-card">
+        <span class="perk-icon" aria-hidden="true">🚚</span>
+        <h3>ENVÍOS A TODO EL PAÍS</h3>
+        <p>RECIBÍ TU PEDIDO DONDE ESTÉS</p>
+      </article>
+
+      <article class="perk-card">
+        <span class="perk-icon" aria-hidden="true">💳</span>
+        <h3>TODOS LOS MEDIOS DE PAGO</h3>
+        <p>TARJETA – TRANSFERENCIA – EFECTIVO</p>
+      </article>
+
+      <article class="perk-card">
+        <span class="perk-icon" aria-hidden="true">💬</span>
+        <h3>SEGUINOS DE CERCA</h3>
+        <p>ENTERATE DE NUEVOS INGRESOS Y NOVEDADES</p>
+      </article>
+    </section>
+
+        <!-- Sección CONTACTO + FORMULARIO -->
+    <section id="contacto" class="contact-section" aria-labelledby="titulo-contacto">
+      <h2 id="titulo-contacto" class="contact-heading">¿CÓMO PODEMOS AYUDARTE?</h2>
+
+      <div class="contact-layout">
+        <!-- Canales directos -->
+        <div class="contact-channels">
+          <article class="channel-card">
+            <span class="channel-icon channel-wa" aria-hidden="true">✆</span>
+            <div>
+              <h3>WhatsApp</h3>
+              <p>2284-683134</p>
+              <p>Consultas rápidas por pedidos, stock o envíos.</p>
+              <a href="https://wa.me/5492284683134" target="_blank" rel="noopener noreferrer">
+                Mandar WhatsApp →
+              </a>
+            </div>
+          </article>
+
+          <article class="channel-card">
+            <span class="channel-icon channel-ig" aria-hidden="true">◎</span>
+            <div>
+              <h3>Instagram</h3>
+              <p>megalux.olavarria</p>
+              <p>Novedades, promos y consultas por mensaje directo.</p>
+              <a
+                href="https://www.instagram.com/megalux.hogar.iluminacion.deco/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Seguinos →
+              </a>
+            </div>
+          </article>
+
+          <article class="channel-card">
+            <span class="channel-icon channel-map" aria-hidden="true">📍</span>
+            <div>
+              <h3>Local en Olavarría</h3>
+              <p>Av. Colón 2045</p>
+              <p>Pasá a retirar o conocernos por el local.</p>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Av.+Colon+2045+Olavarria"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Ver ubicación →
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Formulario -->
+        <form class="contact-form" id="contactForm" novalidate>
+          <h3>Escribinos por acá</h3>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="nombre">Nombre y apellido</label>
+              <input id="nombre" name="nombre" type="text" placeholder="Ej: Lucía Gómez" required>
+            </div>
+
+            <div class="form-field">
+              <label for="telefono">Teléfono</label>
+              <input id="telefono" name="telefono" type="tel" placeholder="Ej: 2284 456789">
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="email">Correo Electrónico</label>
+            <input id="email" name="email" type="email" placeholder="ejemplo@gmail.com" required>
+          </div>
+
+          <div class="form-field">
+            <label for="mensaje">Tu mensaje</label>
+            <textarea
+              id="mensaje"
+              name="mensaje"
+              rows="5"
+              placeholder="Contanos en qué te podemos ayudar..."
+              required
+            ></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn-submit">Enviar mensaje</button>
+          </div>
+
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer rojo -->
+  <footer class="site-footer">
+    <div class="footer-columns">
+      <div class="footer-col">
+        <h4>CONTACTO</h4>
+        <ul>
+          <li><a href="tel:+542284683134">+54 2284 683134</a></li>
+          <li><a href="mailto:megalux@gmail.com">megalux@gmail.com</a></li>
+          <li>Av. Colón 2045</li>
+          <li><a href="https://www.instagram.com/megalux.hogar.iluminacion.deco/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+          <li><a href="https://wa.me/5492284683134" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>CATEGORÍAS</h4>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#categorias">Productos más destacados</a></li>
+          <li><a href="#categorias">Categorías</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-payments" aria-label="Medios de pago">
+      <span class="pay-badge pay-mc">MC</span>
+      <span class="pay-badge pay-visa">VISA</span>
+    </div>
+
+    <p class="footer-copy">
+      © 2026 Megalux · CUIT xx-xxxxxx-x. Todos los derechos reservados.
+    </p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
